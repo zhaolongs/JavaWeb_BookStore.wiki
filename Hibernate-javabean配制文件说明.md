@@ -1,0 +1,1 @@
+welcome hibernate javabean配制文件说明 
