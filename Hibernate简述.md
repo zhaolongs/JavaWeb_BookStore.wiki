@@ -22,10 +22,10 @@ Hibernate的性能非常好，因为它是一个轻量级框架。映射的灵�
 
 
 ### Hibernate 开发节奏
-1、拷贝依赖包
-2、建立Hibernate对应配制文件hibernate.cfg.xml，默认放在src目录下，当然也可以自定配制文件目录
-3、创建javabean对象
-4、创建javabean对象对应的配制文件
-5、将javabean配制文件关联到主 hibernate.cfg.xml文件中
-6、操作数据
+1、拷贝依赖包<br>
+2、建立Hibernate对应配制文件hibernate.cfg.xml，默认放在src目录下，当然也可以自定配制文件目录<br>
+3、创建javabean对象<br>
+4、创建javabean对象对应的配制文件<br>
+5、将javabean配制文件关联到主 hibernate.cfg.xml文件中<br>
+6、操作数据<br>
 
