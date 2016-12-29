@@ -29,21 +29,35 @@ welcome hibernate javabean配制文件说明
 	</class>
 </hibernate-mapping>
 ```
-
-### Hibernate 编码步骤
+#### 主键生成策略
 ```
-// 1、实例化配置对象，加载配置文件 hibernate.cfg.xml
-Configuration configuration = new Configuration().configure();
-// 2、创建会话连接工厂
-SessionFactory sessionFactory = configuration.buildSessionFactory();
-// 3、创建会话	
-Session session = sessionFactory.openSession();
-// 4、开启事务
-Transaction transaction = session.beginTransaction();
-
-//5、 这里可以编写hibernate操作代码逻辑
-//6、提交事务，释放资源		
-transaction.commit();
-session.close();
-sessionFactory.close();
+<id name="id" column="id" type="integer">
+		 	<!-- 主键生成策略 -->
+		 	<generator class="identity"></generator>
+</id>
 ```
+<ul> 
+<li> 
+increment,hibernate自己维护表的数据自动增强，在执行insert之前，先进行查询
+</li>
+<li>
+identity ,hibernate 将使用数据库底层自动增强
+</li>
+<li>
+sequence ,hibernate 将使用数据库底层序列
+</li>
+<li>
+hilo ,hibernate 
+</li>
+<li>
+native ,hibernate 根据底层数据库的能力选择 identity sequence hilo中的一个
+</li>
+
+<li>
+uuid ,hibernate 随机字条串 32位长度
+</li>
+<li>
+assigned ,hibernate  自然主键，生成手动设置
+</li>
+</ul>
+
