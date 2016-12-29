@@ -1,0 +1,1 @@
+welcome hibernate query data to tables
