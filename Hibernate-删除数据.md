@@ -1,0 +1,1 @@
+welcome hibernate delete data to tables
